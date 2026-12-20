@@ -40,6 +40,14 @@ Patients are never system users — no login, no password, no role. They exist o
 
 ![Doctor dashboard](doctor.png)
 
+### Dental Doctor Dashboard
+
+![Dental doctor dashboard](أسنان.png)
+
+### Accountant Dashboard
+
+![Accountant dashboard](accountant.png)
+
 ### Admin Dashboard
 
 ![Admin dashboard](admin.png)
